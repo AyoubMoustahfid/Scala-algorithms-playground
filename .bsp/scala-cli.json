@@ -1,0 +1,20 @@
+{
+  "name": "scala-cli",
+  "argv": [
+    "C:\\Users\\pc\\AppData\\Local\\Coursier\\data\\bin\\.scala-cli.aux.exe",
+    "bsp",
+    "--json-options",
+    "C:\\Users\\pc\\OneDrive\\Desktop\\scala-algorithm\\.scala-build\\ide-options-v2.json",
+    "--json-launcher-options",
+    "C:\\Users\\pc\\OneDrive\\Desktop\\scala-algorithm\\.scala-build\\ide-launcher-options.json",
+    "--envs-file",
+    "C:\\Users\\pc\\OneDrive\\Desktop\\scala-algorithm\\.scala-build\\ide-envs.json",
+    "C:\\Users\\pc\\OneDrive\\Desktop\\scala-algorithm"
+  ],
+  "version": "1.5.1",
+  "bspVersion": "2.1.1",
+  "languages": [
+    "scala",
+    "java"
+  ]
+}
